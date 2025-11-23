@@ -1,0 +1,37 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@client-x/products/domain": ["libs/products/domain/src/index.ts"],
+      "@client-x/products/data-access": [
+        "libs/products/data-access/src/index.ts"
+      ],
+      "@client-x/products/feature-list": [
+        "libs/products/feature-list/src/index.ts"
+      ],
+      "@client-x/shared": ["libs/shared/src/index.ts"],
+      "@client-x/ui": ["libs/shared/ui/src/index.ts"],
+      "@client-x/util": ["libs/shared/util/src/index.ts"],
+      "@client-x/auth/data-access": ["libs/auth/data-access/src/index.ts"],
+      "@client-x/auth/feature-login": ["libs/auth/feature-login/src/index.ts"],
+      "@client-x/auth/feature-register": [
+        "libs/auth/feature-register/src/index.ts"
+      ],
+      "@client-x/auth/shell": ["libs/auth/shell/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
